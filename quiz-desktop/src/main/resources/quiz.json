@@ -1,0 +1,29 @@
+{
+  "title": "Java Basics Quiz",
+  "questions": [
+    {
+      "text": "What does JVM stand for?",
+      "answers": [
+        { "text": "Java Virtual Machine", "correct": true },
+        { "text": "Java Variable Method", "correct": false },
+        { "text": "Just Very Massive", "correct": false }
+      ]
+    },
+    {
+      "text": "Which keyword is used to inherit a class in Java?",
+      "answers": [
+        { "text": "extends", "correct": true },
+        { "text": "implements", "correct": false },
+        { "text": "inherits", "correct": false }
+      ]
+    },
+    {
+      "text": "Which type stores true/false values?",
+      "answers": [
+        { "text": "boolean", "correct": true },
+        { "text": "int", "correct": false },
+        { "text": "String", "correct": false }
+      ]
+    }
+  ]
+}
