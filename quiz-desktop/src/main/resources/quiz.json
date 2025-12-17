@@ -1,0 +1,29 @@
+{
+  "title": "Java Basics Quiz",
+  "questions": [
+    {
+      "text": "What does OOP stand for",
+      "answers": [
+        { "text": "Object-Oriented Programming", "correct": true },
+        { "text": "Open Operational Process", "correct": false },
+        { "text": "Object Output Protocol", "correct": false }
+      ]
+    },
+    {
+      "text": "Which keyword is used to create a subclass in Java?",
+      "answers": [
+        { "text": "extends", "correct": true },
+        { "text": "implements", "correct": false },
+        { "text": "inherits", "correct": false }
+      ]
+    },
+    {
+      "text": "Which type stores true/false values?",
+      "answers": [
+        { "text": "boolean", "correct": true },
+        { "text": "int", "correct": false },
+        { "text": "String", "correct": false }
+      ]
+    }
+  ]
+}
